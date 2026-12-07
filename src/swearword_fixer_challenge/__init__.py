@@ -5,6 +5,8 @@ Leshan K.
 """
 
 def swearword_fixer(word):
+    """ Swearword censoring function. """
+    
     word = word.strip()
 
     strip_word = word
