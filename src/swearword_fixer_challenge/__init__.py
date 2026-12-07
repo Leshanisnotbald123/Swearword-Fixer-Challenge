@@ -24,6 +24,3 @@ def swearword_fixer(word):
         letter_num += 1
 
     return new_word
-
-print(swearword_fixer("  M     a     t t    "))
-
